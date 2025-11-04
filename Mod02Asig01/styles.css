@@ -1,0 +1,771 @@
+/* Variables de colores para una organización religiosa */
+:root {
+    --color-primary: #2c5aa0; /* Azul principal */
+    --color-secondary: #d4af37; /* Dorado - representa divinidad y luz */
+    --color-accent: #1a3a6b; /* Azul oscuro para hover */
+    --color-light: #f8fafc; /* Blanco azulado muy claro */
+    --color-text: #333; /* Color de texto */
+    --color-text-light: #64748b; /* Gris azulado para texto secundario */
+    --color-background: #ffffff; /* Blanco para fondos */
+    --color-section-alt: #f0f4f8; /* Color de sección alterna */
+    --color-border: #ddd; /* Color de bordes */
+    --max-width: 1200px; /* Ancho máximo del contenido */
+}
+
+/* Reset y estilos generales */
+* {
+    margin: 0;
+    padding: 0;
+    box-sizing: border-box;
+}
+
+body {
+    font-family: "Poppins", sans-serif;
+    color: var(--color-text);
+    background-color: #f8f9fa;
+    line-height: 1.8;
+}
+
+/* Grid principal para el cuerpo */
+body {
+    min-height: 100vh;
+    display: grid;
+    grid-template-areas:
+    "header"
+    "acerca-de"
+    "testimonios"
+    "galeria"
+    "como-ayudar"
+    "footer";
+    grid-template-columns: 1fr;
+}
+
+/* Estilos generales */
+header,
+section,
+footer {
+    padding: 80px 20px;
+    text-align: center;
+}
+
+.container {
+    max-width: var(--max-width);
+    margin: 0 auto;
+    width: 100%;
+}
+
+/* Estilos del header */
+header {
+    background-color: var(--color-primary);
+    color: #ffffff;
+    grid-area: header;
+    background: linear-gradient(135deg, var(--color-primary) 0%, var(--color-accent) 100%);
+    position: relative;
+    overflow: hidden;
+}
+
+header::before {
+    content: "";
+    position: absolute;
+    top: 0;
+    left: 0;
+    right: 0;
+    bottom: 0;
+    background-image: url('data:image/svg+xml;utf8,<svg xmlns="http://www.w3.org/2000/svg" viewBox="0 0 100 100" preserveAspectRatio="none"><path fill="%23ffffff" opacity="0.1" d="M0,0 L100,0 L100,100 Z"/></svg>');
+    background-size: cover;
+}
+
+.header-content {
+    max-width: 800px;
+    margin: 0 auto;
+    position: relative;
+    z-index: 1;
+}
+
+header h1 {
+    font-size: 3rem;
+    margin-bottom: 25px;
+    letter-spacing: 1px;
+    text-transform: uppercase;
+    font-weight: 700;
+    line-height: 1.2;
+}
+
+header p {
+    font-size: 1.3rem;
+    opacity: 0.95;
+    margin-bottom: 35px;
+    line-height: 1.6;
+}
+
+.cta-button {
+    display: inline-block;
+    margin-top: 25px;
+    padding: 16px 40px;
+    background-color: var(--color-secondary);
+    color: var(--color-primary);
+    text-decoration: none;
+    border-radius: 6px;
+    font-weight: 700;
+    font-size: 1.1rem;
+    transition: all 0.3s ease;
+    border: 2px solid var(--color-secondary);
+    box-shadow: 0 6px 12px rgba(0, 0, 0, 0.15);
+    text-transform: uppercase;
+    letter-spacing: 0.5px;
+}
+
+.cta-button:hover {
+    background-color: transparent;
+    color: #ffffff;
+    border: 2px solid #ffffff;
+    transform: translateY(-3px);
+    box-shadow: 0 8px 16px rgba(0, 0, 0, 0.2);
+}
+
+/* Estilos de la sección "Acerca de Nosotros" */
+#acerca-de {
+    grid-area: acerca-de;
+    background-color: var(--color-background);
+    color: var(--color-text);
+}
+
+#acerca-de h2 {
+    font-size: 2.5rem;
+    margin-bottom: 30px;
+    color: var(--color-primary);
+    position: relative;
+    display: inline-block;
+}
+
+#acerca-de h2::after {
+    content: "";
+    width: 80px;
+    height: 5px;
+    background-color: var(--color-secondary);
+    position: absolute;
+    bottom: -15px;
+    left: 50%;
+    transform: translateX(-50%);
+    border-radius: 2px;
+}
+
+#acerca-de p {
+    font-size: 1.2rem;
+    max-width: 900px;
+    margin: 40px auto 0;
+    line-height: 1.8;
+    color: #555;
+}
+
+/* Estilos de la sección "Testimonios" */
+#testimonios {
+    grid-area: testimonios;
+    background-color: var(--color-section-alt);
+}
+
+#testimonios h2 {
+    font-size: 2.5rem;
+    margin-bottom: 50px;
+    color: var(--color-primary);
+    position: relative;
+    display: inline-block;
+}
+
+#testimonios h2::after {
+    content: "";
+    width: 80px;
+    height: 5px;
+    background-color: var(--color-secondary);
+    position: absolute;
+    bottom: -15px;
+    left: 50%;
+    transform: translateX(-50%);
+    border-radius: 2px;
+}
+
+.testimonios-grid {
+    display: grid;
+    grid-template-columns: repeat(3, 1fr);
+    gap: 40px;
+    max-width: var(--max-width);
+    margin: 0 auto;
+}
+
+.testimonio {
+    background-color: var(--color-background);
+    padding: 40px 30px;
+    border-radius: 12px;
+    box-shadow: 0 8px 25px rgba(0, 0, 0, 0.1);
+    border-top: 6px solid var(--color-secondary);
+    transition: all 0.3s ease;
+    position: relative;
+    display: flex;
+    flex-direction: column;
+    height: 100%;
+}
+
+.testimonio:hover {
+    transform: translateY(-8px);
+    box-shadow: 0 15px 35px rgba(0, 0, 0, 0.15);
+}
+
+.testimonio::before {
+    content: "\"";
+    font-size: 5rem;
+    color: var(--color-secondary);
+    opacity: 0.15;
+    position: absolute;
+    top: 15px;
+    left: 25px;
+    font-family: Georgia, serif;
+    z-index: 0;
+    line-height: 1;
+}
+
+.testimonio p {
+    font-style: italic;
+    margin-bottom: 25px;
+    line-height: 1.7;
+    color: #555;
+    position: relative;
+    z-index: 1;
+    flex-grow: 1;
+    font-size: 1.1rem;
+}
+
+.testimonio h4 {
+    margin-bottom: 8px;
+    color: var(--color-primary);
+    font-size: 1.2rem;
+    font-weight: 600;
+}
+
+.testimonio span {
+    font-size: 1rem;
+    color: #777;
+    font-weight: 500;
+}
+
+/* Estilos de la sección "Galería" */
+#galeria {
+    grid-area: galeria;
+    background-color: var(--color-background);
+}
+
+#galeria h2 {
+    font-size: 2.5rem;
+    margin-bottom: 50px;
+    color: var(--color-primary);
+    position: relative;
+    display: inline-block;
+}
+
+#galeria h2::after {
+    content: "";
+    width: 80px;
+    height: 5px;
+    background-color: var(--color-secondary);
+    position: absolute;
+    bottom: -15px;
+    left: 50%;
+    transform: translateX(-50%);
+    border-radius: 2px;
+}
+
+.galeria-grid {
+    display: grid;
+    grid-template-columns: repeat(3, 1fr);
+    gap: 40px;
+    max-width: var(--max-width);
+    margin: 0 auto;
+}
+
+.imagen-container {
+    text-align: center;
+    transition: all 0.3s ease;
+    position: relative;
+}
+
+.imagen-container:hover {
+    transform: translateY(-8px);
+}
+
+.imagen-container img {
+    width: 100%;
+    height: 280px;
+    object-fit: cover;
+    border-radius: 12px;
+    box-shadow: 0 8px 25px rgba(0, 0, 0, 0.1);
+    border: 4px solid var(--color-section-alt);
+    transition: all 0.3s ease;
+}
+
+.imagen-container:hover img {
+    transform: scale(1.05);
+    box-shadow: 0 15px 35px rgba(0, 0, 0, 0.2);
+}
+
+.imagen-container p {
+    margin-top: 20px;
+    font-weight: 600;
+    color: var(--color-primary);
+    font-size: 1.1rem;
+}
+
+/* Estilos de la sección "Cómo Puedes Ayudar" */
+#como-ayudar {
+    grid-area: como-ayudar;
+    background-color: var(--color-section-alt);
+}
+
+#como-ayudar h2 {
+    font-size: 2.5rem;
+    margin-bottom: 30px;
+    color: var(--color-primary);
+    position: relative;
+    display: inline-block;
+}
+
+#como-ayudar h2::after {
+    content: "";
+    width: 80px;
+    height: 5px;
+    background-color: var(--color-secondary);
+    position: absolute;
+    bottom: -15px;
+    left: 50%;
+    transform: translateX(-50%);
+    border-radius: 2px;
+}
+
+#como-ayudar > .container > p {
+    font-size: 1.2rem;
+    max-width: 900px;
+    margin: 0 auto 60px;
+    line-height: 1.8;
+    color: #555;
+}
+
+.opciones-ayuda {
+    display: grid;
+    grid-template-columns: repeat(3, 1fr);
+    gap: 40px;
+    max-width: var(--max-width);
+    margin: 0 auto 70px;
+}
+
+.opcion {
+    background-color: var(--color-background);
+    padding: 40px 30px;
+    border-radius: 12px;
+    box-shadow: 0 8px 25px rgba(0, 0, 0, 0.1);
+    transition: all 0.3s ease;
+    border-top: 6px solid var(--color-primary);
+    display: flex;
+    flex-direction: column;
+    height: 100%;
+}
+
+.opcion:hover {
+    transform: translateY(-8px);
+    box-shadow: 0 15px 35px rgba(0, 0, 0, 0.15);
+}
+
+.opcion h3 {
+    color: var(--color-primary);
+    margin-bottom: 20px;
+    font-size: 1.5rem;
+    position: relative;
+    display: inline-block;
+    align-self: flex-start;
+}
+
+.opcion h3::after {
+    content: "";
+    width: 40px;
+    height: 3px;
+    background-color: var(--color-secondary);
+    position: absolute;
+    bottom: -8px;
+    left: 0;
+    border-radius: 2px;
+}
+
+.opcion p {
+    color: #666;
+    line-height: 1.7;
+    flex-grow: 1;
+    font-size: 1.1rem;
+}
+
+/* Estilos para el formulario de suscripción en desktop */
+.suscripcion-desktop {
+    max-width: 700px;
+    margin: 0 auto;
+    background-color: var(--color-background);
+    padding: 50px;
+    border-radius: 12px;
+    box-shadow: 0 8px 25px rgba(0, 0, 0, 0.1);
+    border-top: 6px solid var(--color-secondary);
+}
+
+.suscripcion-desktop h3 {
+    margin-bottom: 30px;
+    color: var(--color-primary);
+    font-size: 1.8rem;
+}
+
+.suscripcion-desktop .formulario-suscripcion {
+    display: flex;
+    flex-direction: column;
+    gap: 20px;
+}
+
+.suscripcion-desktop .input-group {
+    margin-bottom: 0;
+    text-align: left;
+}
+
+.suscripcion-desktop .input-group label {
+    display: block;
+    margin-bottom: 8px;
+    font-weight: 600;
+    color: var(--color-primary);
+    font-size: 1rem;
+}
+
+.suscripcion-desktop input,
+.suscripcion-desktop select {
+    width: 100%;
+    padding: 14px 16px;
+    border: 2px solid var(--color-border);
+    border-radius: 6px;
+    font-family: "Poppins", sans-serif;
+    font-size: 1rem;
+    transition: all 0.3s ease;
+    background-color: white;
+}
+
+.suscripcion-desktop input:focus,
+.suscripcion-desktop select:focus {
+    border-color: var(--color-primary);
+    box-shadow: 0 0 0 3px rgba(44, 90, 160, 0.15);
+    outline: none;
+    transform: translateY(-1px);
+}
+
+/* ESTILOS CORREGIDOS PARA INPUT BUTTON */
+.input-button {
+    width: 100%;
+    padding: 16px;
+    background-color: var(--color-primary);
+    color: white;
+    border: 2px solid var(--color-primary);
+    border-radius: 6px;
+    cursor: pointer;
+    font-family: "Poppins", sans-serif;
+    font-weight: 600;
+    text-align: center;
+    font-size: 1.1rem;
+    text-transform: uppercase;
+    letter-spacing: 0.5px;
+    transition: all 0.3s ease;
+    display: block;
+    margin-top: 10px;
+}
+
+.input-button:hover {
+    background-color: var(--color-accent);
+    border-color: var(--color-accent);
+    transform: translateY(-2px);
+    box-shadow: 0 6px 12px rgba(0, 0, 0, 0.15);
+}
+
+.suscripcion-mobile {
+    display: none;
+}
+
+.form-button {
+    display: inline-block;
+    padding: 16px 35px;
+    background-color: var(--color-primary);
+    color: white;
+    text-decoration: none;
+    border-radius: 6px;
+    font-weight: 600;
+    font-size: 1.1rem;
+    transition: background-color 0.3s;
+    text-transform: uppercase;
+    letter-spacing: 0.5px;
+    box-shadow: 0 4px 8px rgba(0, 0, 0, 0.1);
+}
+
+.form-button:hover {
+    background-color: var(--color-accent);
+    transform: translateY(-2px);
+    box-shadow: 0 6px 12px rgba(0, 0, 0, 0.15);
+}
+
+/* Estilos del footer */
+footer {
+    grid-area: footer;
+    background-color: var(--color-accent);
+    color: #ffffff;
+    font-size: 1rem;
+    padding: 50px 20px;
+    text-align: center;
+}
+
+footer p {
+    margin: 8px 0;
+    font-size: 1.1rem;
+    opacity: 0.95;
+}
+
+/* Estilos para la página del formulario */
+.form-page {
+    min-height: 100vh;
+    display: flex;
+    flex-direction: column;
+}
+
+.form-header {
+    background: linear-gradient(135deg, var(--color-primary) 0%, var(--color-accent) 100%);
+    color: white;
+    padding: 60px 20px;
+    text-align: center;
+}
+
+.form-header h1 {
+    margin-bottom: 15px;
+    font-size: 2.5rem;
+}
+
+.form-header p {
+    font-size: 1.3rem;
+    opacity: 0.95;
+}
+
+.form-container {
+    flex: 1;
+    display: flex;
+    align-items: center;
+    justify-content: center;
+    padding: 60px 20px;
+    background-color: var(--color-section-alt);
+}
+
+.form-content {
+    max-width: 550px;
+    width: 100%;
+    background-color: white;
+    padding: 50px;
+    border-radius: 12px;
+    box-shadow: 0 10px 30px rgba(0, 0, 0, 0.1);
+    border-top: 6px solid var(--color-secondary);
+}
+
+.form-content h2 {
+    margin-bottom: 20px;
+    color: var(--color-primary);
+    text-align: center;
+    font-size: 2.2rem;
+}
+
+.form-content p {
+    margin-bottom: 40px;
+    color: #666;
+    text-align: center;
+    font-size: 1.1rem;
+    line-height: 1.7;
+}
+
+.input-group {
+    margin-bottom: 25px;
+    text-align: left;
+}
+
+.input-group label {
+    display: block;
+    margin-bottom: 10px;
+    font-weight: 600;
+    color: var(--color-primary);
+    font-size: 1.1rem;
+}
+
+.input-group input,
+.input-group select {
+    width: 100%;
+    padding: 16px 18px;
+    border: 2px solid var(--color-border);
+    border-radius: 6px;
+    font-family: "Poppins", sans-serif;
+    font-size: 1rem;
+    transition: all 0.3s ease;
+    background-color: white;
+}
+
+.input-group input::placeholder {
+    color: #999;
+    opacity: 1;
+}
+
+.input-group select {
+    appearance: none;
+    background-image: url("data:image/svg+xml;charset=US-ASCII,<svg xmlns='http://www.w3.org/2000/svg' viewBox='0 0 4 5'><path fill='%23333' d='M2 0L0 2h4zm0 5L0 3h4z'/></svg>");
+    background-repeat: no-repeat;
+    background-position: right 18px center;
+    background-size: 12px;
+    padding-right: 50px;
+    cursor: pointer;
+}
+
+.input-group input:focus,
+.input-group select:focus {
+    border-color: var(--color-primary);
+    box-shadow: 0 0 0 3px rgba(44, 90, 160, 0.15);
+    outline: none;
+    transform: translateY(-2px);
+}
+
+.input-group input:hover,
+.input-group select:hover {
+    border-color: #b3b3b3;
+}
+
+.input-group input:required,
+.input-group select:required {
+    border-left: 4px solid var(--color-secondary);
+}
+
+/* ESTILOS CORREGIDOS PARA LOS BOTONES */
+.submit-btn,
+.input-button,
+input[type="button"].submit-btn,
+input[type="button"].input-button {
+    width: 100%;
+    padding: 16px;
+    background-color: var(--color-primary);
+    color: white;
+    border: 2px solid var(--color-primary);
+    border-radius: 6px;
+    cursor: pointer;
+    font-family: "Poppins", sans-serif;
+    font-weight: 600;
+    text-align: center;
+    font-size: 1.1rem;
+    text-transform: uppercase;
+    letter-spacing: 0.5px;
+    transition: all 0.3s ease;
+    display: block;
+    margin-top: 10px;
+    box-sizing: border-box;
+}
+
+.submit-btn:hover,
+.input-button:hover,
+input[type="button"].submit-btn:hover,
+input[type="button"].input-button:hover {
+    background-color: var(--color-accent);
+    border-color: var(--color-accent);
+    transform: translateY(-2px);
+    box-shadow: 0 6px 12px rgba(0, 0, 0, 0.15);
+}
+
+/* Estilos específicos para el formulario principal */
+.form-buttons .submit-btn,
+.form-buttons input[type="button"].submit-btn {
+    width: 100%;
+    margin-top: 0;
+}
+
+@media (min-width: 769px) {
+    .form-buttons .submit-btn,
+    .form-buttons input[type="button"].submit-btn {
+        width: 48%;
+    }
+}
+
+/* Para pantallas más grandes */
+@media (min-width: 769px) {
+    .form-buttons {
+        flex-direction: row;
+        justify-content: space-between;
+    }
+    
+    .submit-btn,
+    .back-button {
+        width: 48%;
+    }
+}
+
+/* Responsividad para pantallas pequeñas */
+@media (max-width: 768px) {
+    header,
+    section,
+    footer {
+        padding: 60px 20px;
+    }
+    
+    header h1 {
+        font-size: 2.2rem;
+    }
+    
+    header p {
+        font-size: 1.1rem;
+    }
+    
+    .testimonios-grid,
+    .galeria-grid,
+    .opciones-ayuda {
+        grid-template-columns: 1fr;
+        gap: 30px;
+    }
+    
+    .testimonio,
+    .imagen-container,
+    .opcion {
+        margin-bottom: 0;
+    }
+    
+    .suscripcion-desktop {
+        display: none;
+    }
+    
+    .suscripcion-mobile {
+        display: block;
+        margin-top: 40px;
+    }
+    
+    .form-content {
+        padding: 40px 25px;
+        margin: 20px;
+    }
+    
+    .cta-button {
+        padding: 14px 30px;
+        font-size: 1rem;
+    }
+    
+    .form-button {
+        padding: 14px 30px;
+        font-size: 1rem;
+    }
+    
+    #acerca-de h2,
+    #testimonios h2,
+    #galeria h2,
+    #como-ayudar h2 {
+        font-size: 2rem;
+    }
+    
+    .form-buttons {
+        flex-direction: column;
+    }
+    
+    .submit-btn,
+    .back-button {
+        width: 100%;
+    }
+}

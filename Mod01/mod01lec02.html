@@ -1,0 +1,148 @@
+<!DOCTYPE html>
+<html lang="es">
+<head>
+    <meta charset="UTF-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1.0">
+    <title>Página Web con Divs</title>
+    <style>
+        /* Estilos generales */
+        * {
+            margin: 0;
+            padding: 0;
+            box-sizing: border-box;
+            font-family: 'Segoe UI', Tahoma, Geneva, Verdana, sans-serif;
+        }
+        
+        body {
+            background-color: #f5f7fa;
+            color: #333;
+            line-height: 1.6;
+        }
+        
+        .container {
+            width: 90%;
+            max-width: 1200px;
+            margin: 0 auto;
+            padding: 20px;
+        }
+        
+        /* Estilos para el encabezado */
+        .header {
+            background: linear-gradient(135deg, #751cc3, #b17afd);
+            color: white;
+            padding: 40px 0;
+            text-align: center;
+            border-radius: 10px;
+            margin-bottom: 30px;
+            box-shadow: 0 4px 12px rgba(0, 0, 0, 0.1);
+        }
+        
+        .header h1 {
+            font-size: 2.8rem;
+            margin-bottom: 10px;
+            text-shadow: 2px 2px 4px rgba(0, 0, 0, 0.3);
+        }
+        
+        .header p {
+            font-size: 1.2rem;
+            opacity: 0.9;
+        }
+        
+        /* Estilos para el contenido principal */
+        .content {
+            display: flex;
+            gap: 30px;
+            margin-bottom: 30px;
+            flex-wrap: wrap;
+        }
+        
+        .section {
+            flex: 1;
+            min-width: 300px;
+            background: white;
+            padding: 25px;
+            border-radius: 10px;
+            box-shadow: 0 4px 10px rgba(0, 0, 0, 0.08);
+            transition: transform 1s ease, box-shadow 1s ease;
+        }
+        
+        .section:hover {
+            transform: translateY(-5px);
+            box-shadow: 0 8px 16px rgba(0, 0, 0, 0.15);
+        }
+        
+        .section h2 {
+            color: #2c3e50;
+            margin-bottom: 15px;
+            padding-bottom: 10px;
+            border-bottom: 2px solid #3498db;
+        }
+        
+        .section p {
+            color: #555;
+            text-align: justify;
+        }
+        
+        .section-1 {
+            border-top: 5px solid #34d8db;
+        }
+        
+        .section-2 {
+            border-top: 5px solid #0911e8;
+        }
+        
+        /* Estilos para el pie de página */
+        .footer {
+            background: linear-gradient(135deg, #751cc3, #b17afd);
+            color: white;
+            text-align: center;
+            padding: 25px 0;
+            border-radius: 10px;
+            box-shadow: 0 -4px 10px rgba(0, 0, 0, 0.1);
+        }
+        
+        .footer p {
+            font-size: 1.1rem;
+        }
+        
+        /* Estilos responsivos */
+        @media (max-width: 768px) {
+            .content {
+                flex-direction: column;
+            }
+            
+            .header h1 {
+                font-size: 2.2rem;
+            }
+        }
+    </style>
+</head>
+<body>
+    <div class="container">
+        <!-- Encabezado -->
+        <div class="header">
+            <h1>Mi Página Web utilizando Divs</h1>
+            <p>Un ejemplo de como se vería una estructura con los elementos div</p>
+        </div>
+        
+        <!-- Contenido principal dividido en dos secciones -->
+        <div class="content">
+            <div class="section section-1">
+                <h2>Sección 1: Introducción</h2>
+                <p>En HTML hay una etiqueta que es un contenedor genérico que no tiene ningún significado ella sola y es &lt;div&gt;. Ayuda agrupar y organizar el contenido de una página en bloques para aplicar y manejar estilos y diseñps de manera efectiva. También se utilizan clases para diferentes partes del contenido aplicandole estilos de CSS específicos. Al dividir el contenido para organizar la página en diferentes secciones se puede lograr diseñar una página web de forma modular.</p>
+
+            </div>
+            
+            <div class="section section-2">
+                <h2>Sección 2: Ventajas de usar Divs</h2>
+                <p>El uso de la clave &lt;div&gt; combinadola con los CSS permite crear elementos y/o layouts complejos y responsivos. Se pueden proveer elementos, crear columnas, utilizar colores llamativos, y diseñar interfaces modernas que se puedan adaptar a distintos dispositivos y tamaños de pantallas. Además es una herramienta fundamental en el desarrollo páginas web ya que los divs son compatibles con todos los navegadores y son fáciles de entender para los desarrolladores.</p>
+            </div>
+        </div>
+        
+        <!-- Pie de página -->
+        <div class="footer">
+            <p>&copy; 2023 Mi Página Web. Todos los derechos reservados.</p>
+        </div>
+    </div>
+</body>
+</html>

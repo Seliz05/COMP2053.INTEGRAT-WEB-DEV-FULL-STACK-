@@ -1,0 +1,62 @@
+body {
+    display: grid;
+    grid-template-areas:
+        "header header"
+        "article aside"
+        "footer footer";
+    grid-template-columns: 1fr;
+    row-gap: 20px;
+    padding: 20px;
+}
+
+header, article, aside, footer {
+    padding: 20px;
+    background-color: lightgray;
+}
+
+header {
+    grid-area: header;
+}
+
+main {
+    display: flex;
+    flex-direction: row;
+}
+
+article {
+    flex: 1;
+    grid-area: article;
+    background-color: red;
+}
+
+aside {
+    width: 300px;
+    grid-area: aside;
+    background-color: blue;
+    /* flex-grow: 1; */
+
+}
+
+footer {
+    grid-area: footer;
+}
+
+/* Hacemos el sitio web responsivo */
+@media (max-width: 768px) {
+    body {
+        grid-template-areas:
+            "header"
+            "article"
+            "aside"
+            "footer";
+        grid-template-columns: 1fr;
+    }
+
+    main {
+        flex-direction: column;
+        border: 4px dotted green;
+    }
+    aside {
+        width:92%;
+    }
+}

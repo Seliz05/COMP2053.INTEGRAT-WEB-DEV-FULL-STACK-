@@ -1,0 +1,126 @@
+<!DOCTYPE html>
+<html lang="es">
+<head>
+    <meta charset="UTF-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1.0">
+    <title>Landing Page para Los Misioneros de Cristo</title>
+    <link rel="stylesheet" href="styles.css">
+    <link href="https://fonts.googleapis.com/css2?family=Poppins:wght@300;400;500;600;700&display=swap" rel="stylesheet">
+</head>
+<body>
+    <header>
+        <div class="header-content">
+            <h1>Bienvenidos a Los Misioneros de Cristo</h1>
+            <p>Nuestra misión es ayudar a diferentes organizaciones religiosas a establecerse alrededor del mundo, con orientación sobre requisitos básicos, leyes locales y permisos de construcción o alquiler.</p>
+            <a href="#como-ayudar" class="cta-button">Únete a Nuestra Misión</a>
+        </div>
+    </header>
+
+    <section id="acerca-de">
+        <div class="container">
+            <h2>Acerca de Nosotros</h2>
+            <p>Llevamos el Evangelio de Dios a distintas culturas y comunidades alrededor del mundo expandiendo el cristianismo. Nuestro propósito ha sido ayudar a otras iglesias arreglando los templos, influenciar a sistemas educativos y ayudar a personas haciendo trabajos cotidianos y conexiones personales.</p>
+        </div>
+    </section>
+
+    <section id="testimonios">
+        <div class="container">
+            <h2>Testimonios de Nuestra Misión</h2>
+            <div class="testimonios-grid">
+                <div class="testimonio">
+                    <p>"Los Misioneros de Cristo nos guiaron paso a paso en el proceso de establecer nuestra iglesia. Su conocimiento de las leyes locales fue invaluable para nosotros."</p>
+                    <h4>- Pastor Miguel Ángel</h4>
+                    <span>Iglesia Cristiana Emanuel, República Dominicana</span>
+                </div>
+                <div class="testimonio">
+                    <p>"Como voluntario, he sido testigo de cómo transforman comunidades enteras no solo con la palabra de Dios, sino con acción y servicio verdadero."</p>
+                    <h4>- Roberto Santos</h4>
+                    <span>Voluntario por 5 años, Puerto Rico</span>
+                </div>
+                <div class="testimonio">
+                    <p>"La restauración de nuestro templo histórico fue posible gracias al expertise y apoyo de Los Misioneros de Cristo. Bendiciones infinitas."</p>
+                    <h4>- Hermana Carmen</h4>
+                    <span>Comunidad de Fe, México</span>
+                </div>
+            </div>
+        </div>
+    </section>
+    
+    <section id="galeria">
+        <div class="container">
+            <h2>Nuestro Trabajo en Imágenes</h2>
+            <div class="galeria-grid">
+                <div class="imagen-container">
+                    <img src="images/restauracion_iglesia.jpg" alt="Restauración de una iglesia">
+                    <p>Restauración de una iglesia</p>
+                </div>
+                <div class="imagen-container">
+                    <img src="images/escuela_biblica.png" alt="Escuela bíblica">
+                    <p>Escuela bíblica</p>
+                </div>
+                <div class="imagen-container">
+                    <img src="images/servicio_comunitario.png" alt="Servicio comunitario hecho por los misioneros">
+                    <p>Trabajo en Comunidades</p>
+                </div>
+            </div>
+        </div>
+    </section>
+
+    <section id="como-ayudar">
+        <div class="container">
+            <h2>Cómo Puedes Ayudar</h2>
+            <p>Tu apoyo es fundamental para continuar nuestro trabajo. Puedes contribuir de las siguientes maneras:</p>
+            <div class="opciones-ayuda">
+                <div class="opcion">
+                    <h3>Voluntariado</h3>
+                    <p>Únete a nuestros proyectos misioneros y servicios comunitarios.</p>
+                </div>
+                <div class="opcion">
+                    <h3>Donaciones</h3>
+                    <p>Tu aporte económico nos permite financiar proyectos de restauración de templos y hogares y en la educación del Evangelio.</p>
+                </div>
+                <div class="opcion">
+                    <h3>Difusión</h3>
+                    <p>Comparte nuestra misión en tus redes sociales y con tus contactos.</p>
+                </div>
+            </div>
+            
+            <div class="suscripcion-mobile">
+                <a href="formulario.html" class="form-button">Suscríbete a Nuestro Boletín</a>
+            </div>
+            
+            <div class="suscripcion-desktop">
+                <h3>Suscríbete a Nuestro Boletín</h3>
+                <form class="formulario-suscripcion">
+                    <div class="input-group">
+                        <label for="nombre-desktop">Nombre Completo</label>
+                        <input type="text" id="nombre-desktop" placeholder="Tu nombre" required>
+                    </div>
+                    <div class="input-group">
+                        <label for="email-desktop">Correo Electrónico</label>
+                        <input type="email" id="email-desktop" placeholder="tu.correo@ejemplo.com" required>
+                    </div>
+                    <div class="input-group">
+                        <label for="interes-desktop">Área de Interés</label>
+                        <select id="interes-desktop">
+                            <option value="">Selecciona una opción</option>
+                            <option value="voluntariado">Voluntariado</option>
+                            <option value="donaciones">Donaciones</option>
+                            <option value="educacion">Escuela Bíblica</option>
+                            <option value="eventos">Eventos</option>
+                        </select>
+                    </div>
+                    <input type="button" value="Suscribirse" class="input-button" onclick="alert('¡Gracias por suscribirte! Te contactaremos pronto.')">
+                </form>
+            </div>
+        </div>
+    </section>
+    
+    <footer>
+        <div class="container">
+            <p>Contacto: misionerosdecristo@gmail.com | Tel: (787)-123-4567</p>
+            <p>© 2023 Misioneros de Cristo. Todos los derechos reservados.</p>
+        </div>
+    </footer>
+</body>
+</html>

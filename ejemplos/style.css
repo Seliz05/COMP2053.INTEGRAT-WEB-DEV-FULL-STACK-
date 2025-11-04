@@ -1,0 +1,570 @@
+/* Estilos generales */
+* {
+    margin: 0;
+    padding: 0;
+    box-sizing: border-box;
+}
+
+body {
+    font-family: 'Poppins', sans-serif;
+    color: #333;
+    background-color: #f5f5f5;
+    line-height: 1.6;
+}
+
+.container {
+    max-width: 1200px;
+    margin: 0 auto;
+    padding: 0 20px;
+}
+
+/* Grid principal para el cuerpo */
+body {
+    min-height: 100vh;
+    display: grid;
+    grid-template-areas:
+        "header"
+        "acerca-de"
+        "testimonios"
+        "galeria"
+        "como-ayudar"
+        "footer";
+    grid-template-columns: 1fr;
+}
+
+/* Estilos generales */
+header,
+section,
+footer {
+    padding: 60px 20px;
+    text-align: center;
+}
+
+/* Estilos del header */
+header {
+    background-color: #4e54c8;
+    color: #ffffff;
+    grid-area: header;
+    background: linear-gradient(135deg, #2e7d32 0%, #4caf50 100%);
+    display: flex;
+    align-items: center;
+    justify-content: center;
+    min-height: 80vh;
+}
+
+.header-content {
+    max-width: 800px;
+}
+
+header h1 {
+    font-size: 3.5rem;
+    margin-bottom: 20px;
+    letter-spacing: 2px;
+    text-transform: uppercase;
+    text-shadow: 2px 2px 4px rgba(0, 0, 0, 0.3);
+}
+
+header p {
+    font-size: 1.4rem;
+    margin-bottom: 30px;
+    opacity: 0.9;
+}
+
+.cta-button {
+    display: inline-block;
+    background-color: #ff9800;
+    color: white;
+    padding: 12px 30px;
+    border-radius: 50px;
+    text-decoration: none;
+    font-weight: 600;
+    font-size: 1.1rem;
+    transition: all 0.3s ease;
+    box-shadow: 0 4px 15px rgba(0, 0, 0, 0.2);
+}
+
+.cta-button:hover {
+    background-color: #f57c00;
+    transform: translateY(-3px);
+    box-shadow: 0 6px 20px rgba(0, 0, 0, 0.3);
+}
+
+/* Estilos de la sección "Acerca de Nosotros" */
+#acerca-de {
+    grid-area: acerca-de;
+    background-color: #ffffff;
+    color: #333;
+}
+
+#acerca-de h2 {
+    font-size: 2.5rem;
+    margin-bottom: 30px;
+    color: #2e7d32;
+    position: relative;
+}
+
+#acerca-de h2::after {
+    content: "";
+    width: 80px;
+    height: 4px;
+    background-color: #2e7d32;
+    position: absolute;
+    bottom: -15px;
+    left: 50%;
+    transform: translateX(-50%);
+}
+
+#acerca-de p {
+    font-size: 1.2rem;
+    max-width: 900px;
+    margin: 0 auto 40px;
+    line-height: 1.8;
+}
+
+.stats-container {
+    display: flex;
+    justify-content: space-around;
+    flex-wrap: wrap;
+    margin-top: 40px;
+}
+
+.stat {
+    flex: 1;
+    min-width: 200px;
+    margin: 15px;
+    padding: 20px;
+    background-color: #f1f8e9;
+    border-radius: 10px;
+    box-shadow: 0 5px 15px rgba(0, 0, 0, 0.05);
+}
+
+.stat h3 {
+    font-size: 2.5rem;
+    color: #2e7d32;
+    margin-bottom: 10px;
+}
+
+.stat p {
+    font-size: 1rem;
+    margin: 0;
+}
+
+/* Estilos de la sección "Testimonios" */
+#testimonios {
+    grid-area: testimonios;
+    background-color: #f0f4ff;
+}
+
+#testimonios h2 {
+    font-size: 2.5rem;
+    margin-bottom: 40px;
+    color: #1976d2;
+    position: relative;
+}
+
+#testimonios h2::after {
+    content: "";
+    width: 80px;
+    height: 4px;
+    background-color: #1976d2;
+    position: absolute;
+    bottom: -15px;
+    left: 50%;
+    transform: translateX(-50%);
+}
+
+.testimonios-grid {
+    display: grid;
+    grid-template-columns: repeat(3, 1fr);
+    gap: 30px;
+}
+
+.testimonio {
+    background-color: white;
+    padding: 30px;
+    border-radius: 10px;
+    box-shadow: 0 5px 15px rgba(0, 0, 0, 0.1);
+    transition: transform 0.3s ease;
+}
+
+.testimonio:hover {
+    transform: translateY(-10px);
+}
+
+.testimonio p {
+    font-style: italic;
+    margin-bottom: 20px;
+    font-size: 1.1rem;
+}
+
+.testimonio h4 {
+    color: #1976d2;
+    margin-bottom: 5px;
+}
+
+.testimonio span {
+    color: #666;
+    font-size: 0.9rem;
+}
+
+/* Estilos de la sección "Galería" */
+#galeria {
+    grid-area: galeria;
+    background-color: #ffffff;
+}
+
+#galeria h2 {
+    font-size: 2.5rem;
+    margin-bottom: 40px;
+    color: #7b1fa2;
+    position: relative;
+}
+
+#galeria h2::after {
+    content: "";
+    width: 80px;
+    height: 4px;
+    background-color: #7b1fa2;
+    position: absolute;
+    bottom: -15px;
+    left: 50%;
+    transform: translateX(-50%);
+}
+
+.galeria-grid {
+    display: grid;
+    grid-template-columns: repeat(3, 1fr);
+    gap: 30px;
+}
+
+.imagen-container {
+    text-align: center;
+}
+
+.imagen-placeholder {
+    height: 250px;
+    border-radius: 10px;
+    margin-bottom: 15px;
+    box-shadow: 0 5px 15px rgba(0, 0, 0, 0.1);
+}
+
+.reforestacion {
+    background: linear-gradient(135deg, #81c784, #4caf50);
+}
+
+.educacion {
+    background: linear-gradient(135deg, #64b5f6, #1976d2);
+}
+
+.comunidad {
+    background: linear-gradient(135deg, #ba68c8, #7b1fa2);
+}
+
+.imagen-container p {
+    font-weight: 600;
+    color: #444;
+}
+
+/* Estilos de la sección "Cómo Puedes Ayudar" */
+#como-ayudar {
+    grid-area: como-ayudar;
+    background-color: #f0f4ff;
+}
+
+#como-ayudar h2 {
+    font-size: 2.5rem;
+    margin-bottom: 20px;
+    color: #ff6347;
+    position: relative;
+}
+
+#como-ayudar h2::after {
+    content: "";
+    width: 80px;
+    height: 4px;
+    background-color: #ff6347;
+    position: absolute;
+    bottom: -15px;
+    left: 50%;
+    transform: translateX(-50%);
+}
+
+#como-ayudar > .container > p {
+    font-size: 1.2rem;
+    max-width: 800px;
+    margin: 0 auto 40px;
+    line-height: 1.8;
+}
+
+.opciones-ayuda {
+    display: flex;
+    justify-content: space-between;
+    flex-wrap: wrap;
+    margin-bottom: 50px;
+}
+
+.opcion {
+    flex: 1;
+    min-width: 250px;
+    margin: 15px;
+    padding: 25px;
+    background-color: white;
+    border-radius: 10px;
+    box-shadow: 0 5px 15px rgba(0, 0, 0, 0.1);
+}
+
+.opcion h3 {
+    color: #ff6347;
+    margin-bottom: 15px;
+    font-size: 1.5rem;
+}
+
+.suscripcion-mobile {
+    display: none;
+}
+
+.suscripcion-desktop {
+    background-color: white;
+    padding: 30px;
+    border-radius: 10px;
+    box-shadow: 0 5px 15px rgba(0, 0, 0, 0.1);
+    max-width: 600px;
+    margin: 0 auto;
+}
+
+.suscripcion-desktop h3 {
+    color: #ff6347;
+    margin-bottom: 20px;
+    font-size: 1.8rem;
+}
+
+.formulario-suscripcion {
+    display: flex;
+    flex-direction: column;
+    gap: 15px;
+}
+
+.formulario-suscripcion input {
+    padding: 12px 15px;
+    border: 1px solid #ddd;
+    border-radius: 5px;
+    font-size: 1rem;
+    font-family: 'Poppins', sans-serif;
+}
+
+.formulario-suscripcion button {
+    background-color: #ff6347;
+    color: white;
+    border: none;
+    padding: 12px 20px;
+    border-radius: 5px;
+    font-size: 1rem;
+    font-weight: 600;
+    cursor: pointer;
+    transition: background-color 0.3s ease;
+}
+
+.formulario-suscripcion button:hover {
+    background-color: #e5533d;
+}
+
+/* Estilos del footer */
+footer {
+    grid-area: footer;
+    background-color: #343a40;
+    color: #ffffff;
+    font-size: 1rem;
+    padding: 30px 20px;
+    text-align: center;
+}
+
+footer p {
+    margin: 5px 0;
+    opacity: 0.8;
+}
+
+/* Estilos para la página del formulario */
+.form-page {
+    min-height: 100vh;
+    display: flex;
+    flex-direction: column;
+}
+
+.form-header {
+    background: linear-gradient(135deg, #2e7d32 0%, #4caf50 100%);
+    color: white;
+    padding: 40px 20px;
+    text-align: center;
+}
+
+.form-header h1 {
+    font-size: 2.5rem;
+    margin-bottom: 10px;
+}
+
+.form-header p {
+    font-size: 1.2rem;
+    opacity: 0.9;
+}
+
+.form-container {
+    flex: 1;
+    display: flex;
+    align-items: center;
+    justify-content: center;
+    padding: 40px 20px;
+    background-color: #f5f5f5;
+}
+
+.form-content {
+    background-color: white;
+    padding: 40px;
+    border-radius: 10px;
+    box-shadow: 0 5px 25px rgba(0, 0, 0, 0.1);
+    max-width: 500px;
+    width: 100%;
+}
+
+.form-content h2 {
+    color: #2e7d32;
+    margin-bottom: 15px;
+    text-align: center;
+}
+
+.form-content > p {
+    text-align: center;
+    margin-bottom: 30px;
+    color: #666;
+}
+
+.input-group {
+    margin-bottom: 20px;
+}
+
+.input-group label {
+    display: block;
+    margin-bottom: 8px;
+    font-weight: 500;
+    color: #444;
+}
+
+.input-group input,
+.input-group select {
+    width: 100%;
+    padding: 12px 15px;
+    border: 1px solid #ddd;
+    border-radius: 5px;
+    font-size: 1rem;
+    font-family: 'Poppins', sans-serif;
+}
+
+.submit-btn {
+    width: 100%;
+    background-color: #2e7d32;
+    color: white;
+    border: none;
+    padding: 14px 20px;
+    border-radius: 5px;
+    font-size: 1.1rem;
+    font-weight: 600;
+    cursor: pointer;
+    transition: background-color 0.3s ease;
+    margin-top: 10px;
+}
+
+.submit-btn:hover {
+    background-color: #1b5e20;
+}
+
+.back-button {
+    display: block;
+    text-align: center;
+    margin-top: 25px;
+    background-color: #757575;
+    color: white;
+    padding: 12px 20px;
+    border-radius: 5px;
+    text-decoration: none;
+    font-weight: 500;
+    transition: background-color 0.3s ease;
+}
+
+.back-button:hover {
+    background-color: #616161;
+}
+
+.form-button {
+    display: inline-block;
+    background-color: #ff6347;
+    color: white;
+    padding: 12px 25px;
+    border-radius: 5px;
+    text-decoration: none;
+    font-weight: 600;
+    transition: background-color 0.3s ease;
+    margin-top: 20px;
+}
+
+.form-button:hover {
+    background-color: #e5533d;
+}
+
+/* Responsividad para pantallas pequeñas */
+@media (max-width: 768px) {
+    body {
+        grid-template-columns: 1fr;
+    }
+    
+    header,
+    section,
+    footer {
+        padding: 40px 20px;
+    }
+    
+    header h1 {
+        font-size: 2.2rem;
+    }
+    
+    header p {
+        font-size: 1.1rem;
+    }
+    
+    .testimonios-grid {
+        grid-template-columns: 1fr;
+    }
+    
+    .galeria-grid {
+        grid-template-columns: 1fr;
+    }
+    
+    .opciones-ayuda {
+        flex-direction: column;
+    }
+    
+    .suscripcion-desktop {
+        display: none;
+    }
+    
+    .suscripcion-mobile {
+        display: block;
+    }
+    
+    .stats-container {
+        flex-direction: column;
+    }
+    
+    .form-content {
+        padding: 30px 20px;
+    }
+}
+
+/* Responsividad para pantallas medianas */
+@media (max-width: 1024px) and (min-width: 769px) {
+    .testimonios-grid {
+        grid-template-columns: repeat(2, 1fr);
+    }
+    
+    .galeria-grid {
+        grid-template-columns: repeat(2, 1fr);
+    }
+}
